@@ -2,14 +2,16 @@
 
 ## 分支与文件归属
 
-| 成员 | 分支 | 负责文件 |
+| 任务包 | 代码文件 | 认领人 |
 |---|---|---|
-| 组长 张海容 | `feature/zhanghairong-pipeline` | `src/pipeline.py` `tests/` `scripts/` `report/00` `report/03` `README.md` `CONTRIBUTING.md` |
-| 刘翔（A） | `feature/liuxiang-data` | `src/data_prep.py` `scripts/prepare_data.sh` |
-| 谢云洁（B） | `feature/xieyunjie-global` | `src/global_features.py` `experiments/exp_global.py` |
-| 徐璐歆（C） | `feature/xuluxin-local` | `src/local_features.py` `experiments/exp_local.py` |
-| 马嘉晨（D） | `feature/majiachen-classifier` | `src/classifiers.py` `src/evaluate.py` `report/02-实验结果.md` |
-| 黄昊（E） | `feature/huanghao-report` | `experiments/exp_compare.py` `report/01-方法.md` |
+| 1 数据与校验 | `src/data_prep.py` `scripts/prepare_data.sh` | （待认领） |
+| 2 全局颜色特征 | `src/global_features.py` `experiments/exp_global.py` | （待认领） |
+| 3 局部特征与词袋 | `src/local_features.py` `experiments/exp_local.py` | （待认领） |
+| 4 分类器与评估 | `src/classifiers.py` `src/evaluate.py` `report/02-实验结果.md` | （待认领） |
+| 5 对比实验与报告 | `experiments/exp_compare.py` `report/01-方法.md` | （待认领） |
+| 6 统筹与集成 | `src/pipeline.py` `tests/` `scripts/` `report/00` `report/03` | 张海容 |
+
+分支名：`feature/<你的名字>-<任务>`，例如 `feature/liuxiang-data`。
 
 **一个文件只有一个主人。** 要改别人的文件，先在群里说。
 
