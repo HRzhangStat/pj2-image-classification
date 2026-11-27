@@ -1,0 +1,420 @@
+{
+ "datasets": {
+  "food101": {
+   "classes": [
+    "sushi",
+    "tacos",
+    "takoyaki",
+    "tiramisu",
+    "tuna_tartare",
+    "waffles"
+   ],
+   "train": [
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/sushi/100332.jpg",
+     "label": "sushi"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/sushi/1005352.jpg",
+     "label": "sushi"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/sushi/1012499.jpg",
+     "label": "sushi"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tacos/1002217.jpg",
+     "label": "tacos"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tacos/1005454.jpg",
+     "label": "tacos"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tacos/1007867.jpg",
+     "label": "tacos"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/takoyaki/1002167.jpg",
+     "label": "takoyaki"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/takoyaki/1002237.jpg",
+     "label": "takoyaki"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/takoyaki/1003289.jpg",
+     "label": "takoyaki"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tiramisu/1002946.jpg",
+     "label": "tiramisu"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tiramisu/100504.jpg",
+     "label": "tiramisu"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tiramisu/1015080.jpg",
+     "label": "tiramisu"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tuna_tartare/1010528.jpg",
+     "label": "tuna_tartare"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tuna_tartare/1010786.jpg",
+     "label": "tuna_tartare"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tuna_tartare/101595.jpg",
+     "label": "tuna_tartare"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/waffles/100242.jpg",
+     "label": "waffles"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/waffles/100353.jpg",
+     "label": "waffles"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/waffles/1005295.jpg",
+     "label": "waffles"
+    }
+   ],
+   "test": [
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/sushi/101625.jpg",
+     "label": "sushi"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/sushi/1016390.jpg",
+     "label": "sushi"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/sushi/1032052.jpg",
+     "label": "sushi"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tacos/1023947.jpg",
+     "label": "tacos"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tacos/1026681.jpg",
+     "label": "tacos"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tacos/1044043.jpg",
+     "label": "tacos"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/takoyaki/1002013.jpg",
+     "label": "takoyaki"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/takoyaki/1010258.jpg",
+     "label": "takoyaki"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/takoyaki/1022404.jpg",
+     "label": "takoyaki"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tiramisu/1009109.jpg",
+     "label": "tiramisu"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tiramisu/1016527.jpg",
+     "label": "tiramisu"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tiramisu/1061807.jpg",
+     "label": "tiramisu"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tuna_tartare/1008604.jpg",
+     "label": "tuna_tartare"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tuna_tartare/101560.jpg",
+     "label": "tuna_tartare"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/tuna_tartare/1021556.jpg",
+     "label": "tuna_tartare"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/waffles/1005755.jpg",
+     "label": "waffles"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/waffles/102624.jpg",
+     "label": "waffles"
+    },
+    {
+     "path": "data/raw/food-101-coursework-6classes/images/waffles/1028763.jpg",
+     "label": "waffles"
+    }
+   ]
+  },
+  "imagenette": {
+   "classes": [
+    "English springer",
+    "French horn",
+    "cassette player",
+    "chain saw",
+    "church",
+    "garbage truck",
+    "gas pump",
+    "golf ball",
+    "parachute",
+    "tench"
+   ],
+   "train": [
+    {
+     "path": "data/raw/imagenette2-320/train/n01440764/ILSVRC2012_val_00000293.JPEG",
+     "label": "tench"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n01440764/ILSVRC2012_val_00002138.JPEG",
+     "label": "tench"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n01440764/ILSVRC2012_val_00003014.JPEG",
+     "label": "tench"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n02102040/ILSVRC2012_val_00000665.JPEG",
+     "label": "English springer"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n02102040/ILSVRC2012_val_00001968.JPEG",
+     "label": "English springer"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n02102040/ILSVRC2012_val_00002294.JPEG",
+     "label": "English springer"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n02979186/ILSVRC2012_val_00000557.JPEG",
+     "label": "cassette player"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n02979186/ILSVRC2012_val_00002034.JPEG",
+     "label": "cassette player"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n02979186/ILSVRC2012_val_00003944.JPEG",
+     "label": "cassette player"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03000684/ILSVRC2012_val_00000537.JPEG",
+     "label": "chain saw"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03000684/ILSVRC2012_val_00004034.JPEG",
+     "label": "chain saw"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03000684/ILSVRC2012_val_00005506.JPEG",
+     "label": "chain saw"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03028079/ILSVRC2012_val_00004939.JPEG",
+     "label": "church"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03028079/ILSVRC2012_val_00005295.JPEG",
+     "label": "church"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03028079/ILSVRC2012_val_00005598.JPEG",
+     "label": "church"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03394916/ILSVRC2012_val_00000957.JPEG",
+     "label": "French horn"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03394916/ILSVRC2012_val_00003587.JPEG",
+     "label": "French horn"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03394916/ILSVRC2012_val_00003759.JPEG",
+     "label": "French horn"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03417042/ILSVRC2012_val_00001144.JPEG",
+     "label": "garbage truck"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03417042/ILSVRC2012_val_00002434.JPEG",
+     "label": "garbage truck"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03417042/ILSVRC2012_val_00004119.JPEG",
+     "label": "garbage truck"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03425413/ILSVRC2012_val_00002049.JPEG",
+     "label": "gas pump"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03425413/ILSVRC2012_val_00002498.JPEG",
+     "label": "gas pump"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03425413/ILSVRC2012_val_00005183.JPEG",
+     "label": "gas pump"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03445777/ILSVRC2012_val_00002314.JPEG",
+     "label": "golf ball"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03445777/ILSVRC2012_val_00003793.JPEG",
+     "label": "golf ball"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03445777/ILSVRC2012_val_00006468.JPEG",
+     "label": "golf ball"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03888257/ILSVRC2012_val_00002508.JPEG",
+     "label": "parachute"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03888257/ILSVRC2012_val_00002665.JPEG",
+     "label": "parachute"
+    },
+    {
+     "path": "data/raw/imagenette2-320/train/n03888257/ILSVRC2012_val_00004745.JPEG",
+     "label": "parachute"
+    }
+   ],
+   "test": [
+    {
+     "path": "data/raw/imagenette2-320/val/n01440764/ILSVRC2012_val_00009111.JPEG",
+     "label": "tench"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n01440764/ILSVRC2012_val_00009191.JPEG",
+     "label": "tench"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n01440764/ILSVRC2012_val_00017472.JPEG",
+     "label": "tench"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n02102040/ILSVRC2012_val_00004650.JPEG",
+     "label": "English springer"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n02102040/ILSVRC2012_val_00007032.JPEG",
+     "label": "English springer"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n02102040/ILSVRC2012_val_00008162.JPEG",
+     "label": "English springer"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n02979186/ILSVRC2012_val_00008651.JPEG",
+     "label": "cassette player"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n02979186/ILSVRC2012_val_00020400.JPEG",
+     "label": "cassette player"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n02979186/ILSVRC2012_val_00028911.JPEG",
+     "label": "cassette player"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03000684/ILSVRC2012_val_00004262.JPEG",
+     "label": "chain saw"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03000684/ILSVRC2012_val_00007460.JPEG",
+     "label": "chain saw"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03000684/ILSVRC2012_val_00011170.JPEG",
+     "label": "chain saw"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03028079/ILSVRC2012_val_00003351.JPEG",
+     "label": "church"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03028079/ILSVRC2012_val_00003682.JPEG",
+     "label": "church"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03028079/ILSVRC2012_val_00004912.JPEG",
+     "label": "church"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03394916/ILSVRC2012_val_00001492.JPEG",
+     "label": "French horn"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03394916/ILSVRC2012_val_00003620.JPEG",
+     "label": "French horn"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03394916/ILSVRC2012_val_00004301.JPEG",
+     "label": "French horn"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03417042/ILSVRC2012_val_00002210.JPEG",
+     "label": "garbage truck"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03417042/ILSVRC2012_val_00006922.JPEG",
+     "label": "garbage truck"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03417042/ILSVRC2012_val_00008430.JPEG",
+     "label": "garbage truck"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03425413/ILSVRC2012_val_00000732.JPEG",
+     "label": "gas pump"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03425413/ILSVRC2012_val_00001432.JPEG",
+     "label": "gas pump"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03425413/ILSVRC2012_val_00004452.JPEG",
+     "label": "gas pump"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03445777/ILSVRC2012_val_00008161.JPEG",
+     "label": "golf ball"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03445777/ILSVRC2012_val_00009902.JPEG",
+     "label": "golf ball"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03445777/ILSVRC2012_val_00011431.JPEG",
+     "label": "golf ball"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03888257/ILSVRC2012_val_00001440.JPEG",
+     "label": "parachute"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03888257/ILSVRC2012_val_00002990.JPEG",
+     "label": "parachute"
+    },
+    {
+     "path": "data/raw/imagenette2-320/val/n03888257/ILSVRC2012_val_00006561.JPEG",
+     "label": "parachute"
+    }
+   ]
+  }
+ }
+}

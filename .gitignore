@@ -1,0 +1,25 @@
+# 数据（本地解压，不入库）
+data/raw/
+data/manifest.json
+
+# 中间产物
+outputs/
+*.npz
+*.pkl
+*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+
+# 生成的报告
+Project2-*.docx
+*.pdf
