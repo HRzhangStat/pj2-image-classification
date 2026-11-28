@@ -510,8 +510,10 @@ def collect_imagenette(verify: bool, workers: int, soft: bool = False):
                     anomalies["unknown_dir"].append(f"{split}/{child.name}")
             else:
                 anomalies["extra_files"].append(_rel(child))
+    # 官方压缩包自带的说明文件不算杂散文件
+    known_root_files = {"noisy_imagenette.csv"}
     for p in sorted(root.iterdir()):
-        if p.is_file():
+        if p.is_file() and p.name not in known_root_files:
             anomalies["extra_files"].append(_rel(p))
 
     checks.append(_check("无未知类别目录", not anomalies["unknown_dir"],
