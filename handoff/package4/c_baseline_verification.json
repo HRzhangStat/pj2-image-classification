@@ -1,0 +1,120 @@
+{
+  "source_revision": "95a0f91303a6661da41e620e4c17e222c41947aa",
+  "groups": 12,
+  "original_C_function_same_worker_all_match": true,
+  "uploaded_predictions_all_equal": false,
+  "total_uploaded_prediction_mismatches": 8,
+  "max_abs_accuracy_delta": 0.0006666666666665932,
+  "max_abs_macro_f1_delta": 0.0006466063531616051,
+  "interpretation": "C原函数在同一worker中重跑与D全部逐样本预测及指标一致；上传旧产物有少量差异，单独更改cache_size200/512及random_state未复现旧预测。旧运行的完整环境不可得，差异原因未确认；报告采用本次统一环境原始结果，不替换或调参。",
+  "comparisons": [
+    {
+      "file": "food101_orb_bovw_k128_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 0,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 0.0,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "food101_orb_bovw_k256_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 0,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 0.0,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "food101_orb_bovw_k64_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 0,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 0.0,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "food101_sift_bovw_k128_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 0,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 0.0,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "food101_sift_bovw_k256_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 1,
+      "accuracy_delta": 0.0006666666666665932,
+      "macro_f1_delta": 0.0006466063531616051,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "food101_sift_bovw_k64_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 1,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": -5.891852894290839e-06,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "imagenette_orb_bovw_k128_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 1,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 7.65327577245678e-06,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "imagenette_orb_bovw_k256_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 2,
+      "accuracy_delta": -0.0002547770700637164,
+      "macro_f1_delta": -0.0002565461513842626,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "imagenette_orb_bovw_k64_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 1,
+      "accuracy_delta": -0.0002547770700637164,
+      "macro_f1_delta": -0.0002703940533729243,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "imagenette_sift_bovw_k128_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 0,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 0.0,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "imagenette_sift_bovw_k256_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 0,
+      "accuracy_delta": 0.0,
+      "macro_f1_delta": 0.0,
+      "original_C_function_same_worker_matches_D": true
+    },
+    {
+      "file": "imagenette_sift_bovw_k64_svm.json",
+      "classes_equal": true,
+      "y_true_equal": true,
+      "uploaded_prediction_mismatches": 2,
+      "accuracy_delta": -0.0002547770700637164,
+      "macro_f1_delta": -0.0003213063736230426,
+      "original_C_function_same_worker_matches_D": true
+    }
+  ]
+}

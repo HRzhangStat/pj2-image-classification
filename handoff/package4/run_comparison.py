@@ -79,6 +79,8 @@ def main() -> int:
     ap.add_argument("--clfs", nargs="+", choices=["knn", "svm", "logreg"], default=["knn", "svm", "logreg"])
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--jobs", type=int, default=1)
+    ap.add_argument("--append", action="store_true",
+                    help="向已有CSV追加全新配置，保留既有预测、指标及耗时，拒绝重复配置")
     ap.add_argument("--manifest", type=Path, default=None,
                     help="可选官方 manifest；存在 data/manifest.json 时默认自动核对其 SHA256")
     args = ap.parse_args()
@@ -98,13 +100,43 @@ def main() -> int:
     if not files:
         ap.error("未找到特征 NPZ；请先接收 B/C 特征文件")
     summary = args.out_dir / "experiments/classifiers.csv"
+    rows, datasets, checked_features = [], {}, set()
+    if args.append:
+        if not summary.is_file():
+            ap.error("--append 需要已有 classifiers.csv")
+        with summary.open(encoding="utf-8") as stream:
+            reader = csv.DictReader(stream)
+            if reader.fieldnames != FIELDS:
+                ap.error("已有CSV字段与本入口不兼容")
+            rows = list(reader)
+        for row in rows:
+            for key in ("accuracy", "macro_f1", "preprocess_seconds", "train_seconds", "predict_seconds"):
+                row[key] = float(row[key])
+            metric = Path(row["metrics"])
+            if not metric.is_file():
+                ap.error(f"已有指标不存在: {metric}")
+            previous = json.loads(metric.read_text(encoding="utf-8"))
+            if previous["seed"] != args.seed or previous["features_sha256"] != row["features_sha256"]:
+                ap.error(f"已有结果seed或输入哈希不一致: {metric}")
+            feature = Path(previous["features"])
+            if feature not in checked_features:
+                if not feature.is_file() or hashlib.sha256(feature.read_bytes()).hexdigest() != previous["features_sha256"]:
+                    ap.error(f"已有结果的源特征缺失或发生变化: {feature}")
+                meta, _, _, labels_hash = feature_info(feature)
+                reference = datasets.get(meta["dataset"])
+                source_hash = meta.get("manifest_sha256")
+                if reference and (reference[0] != labels_hash or
+                                  reference[1] and source_hash and reference[1] != source_hash):
+                    ap.error(f"已有数据集划分或来源不一致: {feature}")
+                datasets[meta["dataset"]] = (labels_hash, source_hash)
+                checked_features.add(feature)
     manifest_path = args.manifest or ROOT / "data/manifest.json"
     manifest_hash = None
     if manifest_path.exists():
         manifest_hash = hashlib.sha256(manifest_path.read_bytes()).hexdigest()
     elif args.manifest:
         ap.error(f"manifest 不存在: {args.manifest}")
-    jobs, tags, datasets = [], set(), {}
+    jobs, tags = [], set()
     for path in sorted(files):
         try:
             meta, tag, family, labels_hash = feature_info(path)
@@ -133,9 +165,14 @@ def main() -> int:
     for job in jobs:
         planned.extend(job[-3:])
     for path in planned:
+        if args.append and path in (summary, summary.with_suffix(".md")):
+            continue
         if path.exists():
             ap.error(f"拒绝覆盖已有产物: {path}；请指定新的 --out-dir")
-    rows = []
+    old_stems = {Path(row["metrics"]).stem for row in rows}
+    for job in jobs:
+        if job[-2].stem in old_stems:
+            ap.error(f"拒绝追加重复配置: {job[-2].stem}")
     for path, meta, family, clf, pred, metrics, figure in jobs:
         commands = [
             [sys.executable, str(ROOT / "src/classifiers.py"), "--features", str(path),

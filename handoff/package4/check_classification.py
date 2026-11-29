@@ -211,6 +211,30 @@ class ClassificationChecks(unittest.TestCase):
         self.assertIn("标签序列不一致", result.stderr)
         self.assertFalse(out.exists())
 
+    def test_append_adds_new_configs_and_preserves_existing_predictions(self):
+        first = self.fixture(self.work / "features/global_synthetic_hsv_hist.npz")
+        second = self.fixture(self.work / "features/bins16/global_synthetic_hsv_hist.npz",
+                              meta=json.dumps({"dataset": "synthetic", "method": "hsv_hist", "dim": 4,
+                                               "params": {"bins": 16}}))
+        out = self.work / "comparison"
+        self.cli("handoff/package4/run_comparison.py", "--features", first, "--out-dir", out, "--clfs", "svm")
+        original = (out / "pred/synthetic_hsv_hist_bins8_svm.json").read_bytes()
+        self.cli("handoff/package4/run_comparison.py", "--features", second, "--out-dir", out,
+                 "--clfs", "svm", "--append")
+        with (out / "experiments/classifiers.csv").open() as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(original, (out / "pred/synthetic_hsv_hist_bins8_svm.json").read_bytes())
+        self.cli("handoff/package4/run_comparison.py", "--features", second, "--out-dir", out,
+                 "--clfs", "svm", "--append", ok=False)
+        third = self.fixture(self.work / "features/bins32/global_synthetic_hsv_hist.npz",
+                             y_train=np.tile(np.arange(3, dtype=np.int32), 12),
+                             meta=json.dumps({"dataset": "synthetic", "method": "hsv_hist", "dim": 4,
+                                              "params": {"bins": 32}}))
+        result = self.cli("handoff/package4/run_comparison.py", "--features", third, "--out-dir", out,
+                          "--clfs", "svm", "--append", ok=False)
+        self.assertIn("标签序列不一致", result.stderr)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
