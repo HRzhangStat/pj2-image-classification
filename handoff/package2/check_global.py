@@ -81,7 +81,7 @@ def check_synthetic():
 def check_real():
     manifest=json.loads((ROOT/'data/manifest.json').read_text())['datasets']
     count=0
-    for path in sorted((ROOT/'outputs/features').rglob('*.npz')):
+    for path in sorted((ROOT/'outputs/features').rglob('global_*.npz')):
         with np.load(path,allow_pickle=False) as z:
             m=json.loads(str(z['meta'])); d=manifest[m['dataset']]
             assert z['meta'].shape==() and list(z['classes'])==d['classes']
@@ -130,6 +130,6 @@ def check_validation():
 
 if __name__=='__main__':
     check_synthetic()
-    if (ROOT/'outputs/features').exists() and list((ROOT/'outputs/features').rglob('*.npz')):
+    if (ROOT/'outputs/features').exists() and list((ROOT/'outputs/features').rglob('global_*.npz')):
         check_real()
         check_validation()
