@@ -74,7 +74,7 @@ def main():
     for clf in args.clfs:
         pred = work/f'probe_{clf}.json'
         rc = run([sys.executable, 'src/classifiers.py', '--features', probe, '--clf', clf,
-                  '--out', pred], work/f'probe_{clf}.log')
+                  '--out', pred, '--seed', args.seed], work/f'probe_{clf}.log')
         if rc == 0:
             rc = run([sys.executable, 'src/evaluate.py', '--pred', pred,
                       '--out', work/f'probe_{clf}_metrics.json', '--fig', work/f'probe_{clf}.png'],
@@ -118,7 +118,7 @@ def main():
                 for stage, path in [('validation', validation), ('test', feature)]:
                     pred = work/f'{tag}_{clf}_{stage}.json'
                     metrics = work/f'{tag}_{clf}_{stage}_metrics.json'
-                    rc = run([sys.executable,'src/classifiers.py','--features',path,'--clf',clf,'--out',pred],
+                    rc = run([sys.executable,'src/classifiers.py','--features',path,'--clf',clf,'--out',pred,'--seed',args.seed],
                              work/f'{tag}_{clf}_{stage}_classifier.log')
                     if rc == 0:
                         rc = run([sys.executable,'src/evaluate.py','--pred',pred,'--out',metrics,
@@ -129,7 +129,9 @@ def main():
                     rows.append(dict(base, n_train=len(fit) if stage=='validation' else len(d['y_train']),
                                      n_test=len(val) if stage=='validation' else len(d['y_test']),
                                      stage=stage,status='completed', accuracy=m['accuracy'],
-                                     macro_f1=m['macro_f1'],reason='训练/预测耗时由包4接口暂未提供'))
+                                     macro_f1=m['macro_f1'],train_seconds=m.get('train_seconds',''),
+                                     predict_seconds=m.get('predict_seconds',''),
+                                     reason='' if 'train_seconds' in m and 'predict_seconds' in m else '包4未提供独立计时'))
                     save_csv(csv_path,rows)
     # 仅用训练内验证 macro-F1 选择；平分时按配置名固定排序。
     completed = [r for r in rows if r['stage']=='validation' and r['status']=='completed']
