@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "global": {
+      "archive": "features.zip",
+      "archive_sha256": "785c7c75dd422752f6578d2398ea7cbaff75d49e69c405e567a83cd6e267c637"
+    },
+    "local": {
+      "git_branch": "feature/majiachen-local-results",
+      "git_revision": "95a0f91303a6661da41e620e4c17e222c41947aa"
+    }
+  },
+  "manifest_received": false,
+  "declared_manifest_sha256": "5fc15b35c876e5992eee8a92c6af103074d7c523e7625043fb26d1bfcd57dc6e",
+  "feature_count": 24,
+  "datasets": {
+    "food101": {
+      "classes": [
+        "sushi",
+        "tacos",
+        "takoyaki",
+        "tiramisu",
+        "tuna_tartare",
+        "waffles"
+      ],
+      "n_train": 4500,
+      "n_test": 1500,
+      "train_counts": [
+        750,
+        750,
+        750,
+        750,
+        750,
+        750
+      ],
+      "test_counts": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "train_labels_sha256": "9ef679268ac4b31dfe3eee3e2fda7d4299743621a670c39c65c2b0b6553a8df1",
+      "test_labels_sha256": "9cd99e944d3086750b903a6eb67ff676c82e07c73a9c55de922d897ba3660069"
+    },
+    "imagenette": {
+      "classes": [
+        "English springer",
+        "French horn",
+        "cassette player",
+        "chain saw",
+        "church",
+        "garbage truck",
+        "gas pump",
+        "golf ball",
+        "parachute",
+        "tench"
+      ],
+      "n_train": 9469,
+      "n_test": 3925,
+      "train_counts": [
+        955,
+        956,
+        993,
+        858,
+        941,
+        961,
+        931,
+        951,
+        960,
+        963
+      ],
+      "test_counts": [
+        395,
+        394,
+        357,
+        386,
+        409,
+        389,
+        419,
+        399,
+        390,
+        387
+      ],
+      "train_labels_sha256": "2ecb715d4a0d63ceaca409ff1a38966fcc36a7a550e46369e9a22c4bb5c093ba",
+      "test_labels_sha256": "2ef44da6de33e5d5b876c44b04a90db70e5fc50937e4866ad04583cf1d38c524"
+    }
+  },
+  "files": [
+    {
+      "path": "outputs/features/bins16/global_food101_hsv_hist.npz",
+      "sha256": "aeec3e43048dbf5629725ec317f7d6d051bf4692557abf849a6180eb1950cd93",
+      "bytes": 876523,
+      "source": "global",
+      "dataset": "food101",
+      "method": "hsv_hist",
+      "dim": 48,
+      "bins": 16,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/bins16/global_food101_rgb_hist.npz",
+      "sha256": "cdd7afac9ad09bb13321e4838bc117843cb15371d8e340c5a2b7aef10a52d11a",
+      "bytes": 888346,
+      "source": "global",
+      "dataset": "food101",
+      "method": "rgb_hist",
+      "dim": 48,
+      "bins": 16,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/bins16/global_imagenette_hsv_hist.npz",
+      "sha256": "4927d73291c75bc83bc9110171c85a53c84dd813aeb393f0fd23480a634f5ae6",
+      "bytes": 2215414,
+      "source": "global",
+      "dataset": "imagenette",
+      "method": "hsv_hist",
+      "dim": 48,
+      "bins": 16,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/bins16/global_imagenette_rgb_hist.npz",
+      "sha256": "92a71173eec320133765a1dbb00d5bd49faeda0fec8debaa225d9bafeb0955f5",
+      "bytes": 2222561,
+      "source": "global",
+      "dataset": "imagenette",
+      "method": "rgb_hist",
+      "dim": 48,
+      "bins": 16,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/global_food101_color_moments.npz",
+      "sha256": "c4615142d9671337407225bf9c22a5998463fda7055e8a0ab71f46b00a088b44",
+      "bytes": 197115,
+      "source": "global",
+      "dataset": "food101",
+      "method": "color_moments",
+      "dim": 9,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "none"
+    },
+    {
+      "path": "outputs/features/global_food101_hsv_hist.npz",
+      "sha256": "c2295d1d513b58094c690b708036b557b29995eb69deed99f3304dfc54b6a8db",
+      "bytes": 458967,
+      "source": "global",
+      "dataset": "food101",
+      "method": "hsv_hist",
+      "dim": 24,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/global_food101_hsv_hist_spatial.npz",
+      "sha256": "77dbd90c73cb7988931f5e28b65ebccf6865bd6bc1a5e6c2dc0e9abb6e5b5b35",
+      "bytes": 1647671,
+      "source": "global",
+      "dataset": "food101",
+      "method": "hsv_hist_spatial",
+      "dim": 96,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/global_food101_rgb_hist.npz",
+      "sha256": "d66d1293f61d06d360d5638f4d35e311399cc9107e0da8a3cb98ebbbab95df57",
+      "bytes": 460574,
+      "source": "global",
+      "dataset": "food101",
+      "method": "rgb_hist",
+      "dim": 24,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/global_imagenette_color_moments.npz",
+      "sha256": "e70f6a83dac8e6edcc87af3c91504224244b973c92101b864b37eb36ed9618c9",
+      "bytes": 432417,
+      "source": "global",
+      "dataset": "imagenette",
+      "method": "color_moments",
+      "dim": 9,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "none"
+    },
+    {
+      "path": "outputs/features/global_imagenette_hsv_hist.npz",
+      "sha256": "332238f769903dd7e92b63fbf4b573ae845c3e4bc54c2d78bc446a18e04f6802",
+      "bytes": 1137675,
+      "source": "global",
+      "dataset": "imagenette",
+      "method": "hsv_hist",
+      "dim": 24,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/global_imagenette_hsv_hist_spatial.npz",
+      "sha256": "629811aa5b2bc9d27b67adb39c1ac50025114a0515d5bf54631b66534d43c4da",
+      "bytes": 4155805,
+      "source": "global",
+      "dataset": "imagenette",
+      "method": "hsv_hist_spatial",
+      "dim": 96,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/global_imagenette_rgb_hist.npz",
+      "sha256": "c7bce59d4bc7b7e7333df4eb06d2688b1f0580e499d491c5704b64f7fb8feb6a",
+      "bytes": 1131904,
+      "source": "global",
+      "dataset": "imagenette",
+      "method": "rgb_hist",
+      "dim": 24,
+      "bins": 8,
+      "vocab": null,
+      "normalization": "L1"
+    },
+    {
+      "path": "outputs/features/local_food101_orb_bovw_k128.npz",
+      "sha256": "0f566eb11f75dd67a1a75158ce0a77590883b74cd8f050a60b5fddeffc9a9da5",
+      "bytes": 843904,
+      "source": "local",
+      "dataset": "food101",
+      "method": "orb_bovw",
+      "dim": 128,
+      "bins": null,
+      "vocab": 128,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_food101_orb_bovw_k256.npz",
+      "sha256": "56e6aeb692972c420bced8ae937d403f4b366cb3270683dfcc9de073d84ff978",
+      "bytes": 1210493,
+      "source": "local",
+      "dataset": "food101",
+      "method": "orb_bovw",
+      "dim": 256,
+      "bins": null,
+      "vocab": 256,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_food101_orb_bovw_k64.npz",
+      "sha256": "af6a3755b6bd42146c20dcf7e584eb5583f23dbecf2ca6969daa87c8ba09f696",
+      "bytes": 561649,
+      "source": "local",
+      "dataset": "food101",
+      "method": "orb_bovw",
+      "dim": 64,
+      "bins": null,
+      "vocab": 64,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_food101_sift_bovw_k128.npz",
+      "sha256": "db6c4bda780a6661e479f2de5195c29b5b306c040dc53a33abad23c2ec760f80",
+      "bytes": 686169,
+      "source": "local",
+      "dataset": "food101",
+      "method": "sift_bovw",
+      "dim": 128,
+      "bins": null,
+      "vocab": 128,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_food101_sift_bovw_k256.npz",
+      "sha256": "07db8e664d7a391295cf4205712a240d0850eec32c08fa6b6f2befd25555c00c",
+      "bytes": 1022675,
+      "source": "local",
+      "dataset": "food101",
+      "method": "sift_bovw",
+      "dim": 256,
+      "bins": null,
+      "vocab": 256,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_food101_sift_bovw_k64.npz",
+      "sha256": "b00f7f4296dc7e6c5e30393354b44407f76a90025782c65846cd0d0b0e8475d7",
+      "bytes": 456565,
+      "source": "local",
+      "dataset": "food101",
+      "method": "sift_bovw",
+      "dim": 64,
+      "bins": null,
+      "vocab": 64,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_imagenette_orb_bovw_k128.npz",
+      "sha256": "d1dd3af0b85b561881f45a5d4d1702eb46e35b25cb8d12b0dcfd06edd0bfac11",
+      "bytes": 1891324,
+      "source": "local",
+      "dataset": "imagenette",
+      "method": "orb_bovw",
+      "dim": 128,
+      "bins": null,
+      "vocab": 128,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_imagenette_orb_bovw_k256.npz",
+      "sha256": "8575eefe28e40edce135f6c1c932bb30fe9bdb611ce3bc65cb91eb2c055423a2",
+      "bytes": 2663343,
+      "source": "local",
+      "dataset": "imagenette",
+      "method": "orb_bovw",
+      "dim": 256,
+      "bins": null,
+      "vocab": 256,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_imagenette_orb_bovw_k64.npz",
+      "sha256": "f97fbe69fa0c8676e7c9ce934dec5e6908c3dd809b93178534c6ba023ed72225",
+      "bytes": 1284408,
+      "source": "local",
+      "dataset": "imagenette",
+      "method": "orb_bovw",
+      "dim": 64,
+      "bins": null,
+      "vocab": 64,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_imagenette_sift_bovw_k128.npz",
+      "sha256": "62417c1f039e54c601cca57140fc6edc99ee89a901cb0253560f73e1fabf523e",
+      "bytes": 1552148,
+      "source": "local",
+      "dataset": "imagenette",
+      "method": "sift_bovw",
+      "dim": 128,
+      "bins": null,
+      "vocab": 128,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_imagenette_sift_bovw_k256.npz",
+      "sha256": "a41cd312cee164954f93a431c6912f6ae686c72c6474265e6a659bebc2197772",
+      "bytes": 2250750,
+      "source": "local",
+      "dataset": "imagenette",
+      "method": "sift_bovw",
+      "dim": 256,
+      "bins": null,
+      "vocab": 256,
+      "normalization": "l1"
+    },
+    {
+      "path": "outputs/features/local_imagenette_sift_bovw_k64.npz",
+      "sha256": "52815ca9d9d1584162c9038f46b3b9b90576b516ca16f27807d43a553107ed03",
+      "bytes": 1049907,
+      "source": "local",
+      "dataset": "imagenette",
+      "method": "sift_bovw",
+      "dim": 64,
+      "bins": null,
+      "vocab": 64,
+      "normalization": "l1"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "feature_count": 24,
+  "configurations": 72,
+  "train_row_exposures": 502884,
+  "test_prediction_rows": 195300,
+  "formal_wall_seconds": 325.50738212640863,
+  "formal_children_cpu_seconds": 321.853889,
+  "gpu_hours": 0,
+  "phases": {
+    "global36": {
+      "hostname": "rjob-b5169d8a305c9e0e-8d40ed70322922d2-0",
+      "wall_seconds": 119.32127919408958,
+      "children_user_cpu_seconds": 106.990273,
+      "children_system_cpu_seconds": 10.419822,
+      "max_child_rss_kib": 162680,
+      "allocated_cpu": 4,
+      "gpu": 0,
+      "jobs": 1,
+      "expected_configurations": 36
+    },
+    "local36": {
+      "hostname": "rjob-9862a3b2733dec5b-8d40ed70322922d2-0",
+      "wall_seconds": 206.18610293231905,
+      "children_user_cpu_seconds": 176.60774,
+      "children_system_cpu_seconds": 27.836054,
+      "max_child_rss_kib": 165268,
+      "allocated_cpu": 2,
+      "gpu": 0,
+      "jobs": 1,
+      "new_configurations": 36,
+      "total_configurations": 72
+    }
+  },
+  "checks": {
+    "regression_tests": 15,
+    "regression_seconds": 88.972,
+    "independently_verified_metric_files": 72,
+    "input_hashes_verified": 24,
+    "original_C_function_comparison_groups": 12
+  }
+}

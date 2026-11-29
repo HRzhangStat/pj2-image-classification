@@ -1,0 +1,26 @@
+{
+  "namespace": "ailab-p1",
+  "verified_at_utc": "2026-11-29T12:09:49.338537+00:00",
+  "jobs": [
+    {
+      "rjob": "pj2-package4-cpu-20261129",
+      "replica": "pj2-package4-cpu-20261129-njbxk",
+      "creator": "xuluxin",
+      "allocated_cpu": 4,
+      "requested_gpu": 0,
+      "rjob_not_found_verified": true,
+      "replica_absent_verified": true
+    },
+    {
+      "rjob": "pj2-package4-local-20261129",
+      "replica": "pj2-package4-local-20261129-w8znh",
+      "creator": "xuluxin",
+      "allocated_cpu": 2,
+      "requested_gpu": 0,
+      "rjob_not_found_verified": true,
+      "replica_absent_verified": true
+    }
+  ],
+  "owned_p1_process_empty": true,
+  "existing_gpu_resources_changed": false
+}

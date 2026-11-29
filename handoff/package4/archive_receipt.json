@@ -1,0 +1,11 @@
+{
+  "remote": "quxiaoye:moegroup/xuluxin/pj2-image-classification/package4/20261129-all72/package4_results_20261129_all72.zip",
+  "sha256": "99add8212b4e07058e1f9ff0cf8e9ea49c2c3342b862a34fc5df6ce3cc5563ad",
+  "bytes": 40674138,
+  "configurations": 72,
+  "files": 266,
+  "readback_verified": true,
+  "staging_cleanup_requested": true,
+  "delivery_consumer": "用户及组长下载/集成；确认接收后清理本地ZIP",
+  "local_delivery": "/mnt/shared-storage-user/xuluxin/fudan_homework/information/pj2-image-classification/outputs/delivery/package4_results_20261129_all72.zip"
+}
