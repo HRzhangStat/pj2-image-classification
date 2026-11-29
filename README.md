@@ -30,7 +30,7 @@ pj2-image-classification/
 │   ├── exp_global.py           # B：颜色特征方法对比
 │   ├── exp_local.py            # C：词袋参数对比
 │   └── exp_compare.py          # E：全局 vs 局部、两个数据集
-├── outputs/                    # 所有产物（不入库）
+├── outputs/                    # 实验特征、预测、指标与结果图表
 ├── report/                     # 报告，按章节分文件
 ├── scripts/                    # 环境、数据、自检、出报告
 └── tests/test_contract.py      # 接口契约测试

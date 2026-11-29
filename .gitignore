@@ -2,9 +2,13 @@
 data/raw/
 data/manifest.json
 
-# 中间产物
-outputs/
-*.npz
+# 本地实验检查、冒烟输出与交付压缩包
+/outputs/checks/
+/outputs/smoke/
+/outputs/.mplconfig/
+/outputs/*.zip
+
+# 模型与数组缓存
 *.pkl
 *.npy
 
