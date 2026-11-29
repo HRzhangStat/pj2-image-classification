@@ -57,9 +57,8 @@ exp(compare): 增加两个数据集的对比表
 
 ## 数据与产物
 
-- `data/raw/`、`data/manifest.json`、`outputs/` **都不入库**（已在 `.gitignore`）
-- 需要数据的人自己跑 `bash scripts/prepare_data.sh`
-- 中间产物（`.npz`、`.pkl`）只放本地，需要共享时在群里发
+- 正式实验产物随对应分支提交到 `outputs/`，包括 NPZ 特征、实验表、预测、评估指标和图表。组员可以直接从仓库拉取并复用。
+- 原始图像保存在本地 `data/raw/`。需要重新提取特征时，运行 `bash scripts/prepare_data.sh` 生成本地 `data/manifest.json`。
 
 ---
 
