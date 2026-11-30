@@ -129,6 +129,10 @@ def load_package4_table() -> list[dict]:
         if line.startswith("### "):
             dataset = next((key for key, (label, _) in DATASETS.items()
                             if line.startswith(f"### {label}")), None)
+        elif line.startswith("**表"):
+            # 2.3 的表格标题形如“**表 2-5 分类器结果（Food-101，...）**”。
+            dataset = next((key for key, (label, _) in DATASETS.items()
+                            if label in line), None)
         if dataset is None or not line.startswith("|"):
             continue
         cells = [cell.strip() for cell in line.strip("|").split("|")]
@@ -183,8 +187,8 @@ def reference_comparison(rows: list[dict]) -> list[tuple[str, dict | None, dict 
 
 def reference_table(paired: list[tuple[str, dict | None, dict | None]]) -> list[str]:
     lines = [
-        "| 数据集 | HSV Accuracy / Macro-F1 | SIFT-BoVW Accuracy / Macro-F1 | Δ Accuracy | Δ Macro-F1 |",
-        "|:------------|:-----------------|:-----------------|-------:|-------:|",
+        "| 数据集 | HSV Acc./F1 | SIFT-BoVW Acc./F1 | Δ Acc. | Δ F1 |",
+        "|:--------------------|:--------------------------------|:--------------------------------|------------:|------------:|",
     ]
     for name, global_row, local_row in paired:
         differences = [
@@ -237,7 +241,7 @@ def updated_report(rows: list[dict], figure: Path) -> str:
     missing = [name for name, global_row, local_row in paired if not (global_row and local_row)]
     if missing:
         lines.extend([f"{'、'.join(missing)} 的主对照尚未配齐，表中保留缺项。", ""])
-    lines.extend([f"![两个数据集的官方测试准确率对比](<{fig_path}>)", "", REPORT_END])
+    lines.extend([f"![图 2-5 两个数据集的官方测试准确率对比](<{fig_path}>)", "", REPORT_END])
     return before + "\n".join(lines) + after
 
 
