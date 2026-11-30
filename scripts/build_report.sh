@@ -34,5 +34,9 @@ if command -v python3 >/dev/null 2>&1 && [ -f "$ROOT/scripts/fix_docx_tables.py"
   python3 "$ROOT/scripts/fix_docx_tables.py" "$OUT" || true
 fi
 
+if command -v python3 >/dev/null 2>&1 && [ -f "$ROOT/scripts/add_page_numbers.py" ]; then
+  python3 "$ROOT/scripts/add_page_numbers.py" "$OUT" || true
+fi
+
 echo
 echo "已生成: $OUT"
