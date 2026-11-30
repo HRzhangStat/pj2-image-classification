@@ -184,7 +184,7 @@ def reference_comparison(rows: list[dict]) -> list[tuple[str, dict | None, dict 
 def reference_table(paired: list[tuple[str, dict | None, dict | None]]) -> list[str]:
     lines = [
         "| 数据集 | HSV Accuracy / Macro-F1 | SIFT-BoVW Accuracy / Macro-F1 | Δ Accuracy | Δ Macro-F1 |",
-        "|---|---:|---:|---:|---:|",
+        "|:------------|:-----------------|:-----------------|-------:|-------:|",
     ]
     for name, global_row, local_row in paired:
         differences = [
